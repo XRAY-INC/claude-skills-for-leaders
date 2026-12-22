@@ -6,7 +6,7 @@ If this is the first time you've opened a GitHub repository, welcome — this pa
 
 ## What is this place?
 
-This is a **GitHub repository** (or "repo" for short) — basically a folder of files, stored online, that can be shared, downloaded, and updated over time. Right now it contains five text files. Each one teaches Claude how to do a specific task the way you'd want it done, instead of generically.
+This is a **GitHub repository** (or "repo" for short) — basically a folder of files, stored online, that can be shared, downloaded, and updated over time. Right now it contains six text files. Each one teaches Claude how to do a specific task the way you'd want it done, instead of generically.
 
 You don't need to know anything about coding to use what's in here.
 
