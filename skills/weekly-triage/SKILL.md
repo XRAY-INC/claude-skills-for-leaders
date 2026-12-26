@@ -1,6 +1,7 @@
 ---
 name: weekly-triage
-description: Generates the user's weekly email triage brief. ALWAYS trigger when the user types the exact command "/weekly-triage", or close variants like "weekly triage", "run my weekly triage", "do my weekly triage". Produces a single one-page markdown brief covering three things from the past week's Gmail: missed business opportunities, other buried important emails needing a reply, and people the user is still waiting to hear back from (7+ days, no response). Every flagged item gets a one-line "why it matters" and a drafted reply the user can copy and send themselves — this skill never sends email or creates Gmail drafts on its own. Do not use for general one-off email questions or unrelated inbox searches outside the explicit /weekly-triage trigger.
+description: >-
+  Generates the user's weekly email triage brief. ALWAYS trigger when the user types the exact command "/weekly-triage", or close variants like "weekly triage", "run my weekly triage", "do my weekly triage". Produces a single one-page markdown brief covering three things from the past week's Gmail: missed business opportunities, other buried important emails needing a reply, and people the user is still waiting to hear back from (7+ days, no response). Every flagged item gets a one-line "why it matters" and a drafted reply the user can copy and send themselves — this skill never sends email or creates Gmail drafts on its own. Do not use for general one-off email questions or unrelated inbox searches outside the explicit /weekly-triage trigger.
 ---
 
 # Weekly Triage
